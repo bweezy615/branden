@@ -2,13 +2,13 @@
 
 GTA 6 launched today, and streamer marathons are live right now. Pool campaigns split a fixed pot by each clipper's share of approved views **when the pool ends**, so posting early, while few clippers have joined, wins the biggest share. Also on the supervisor's per-view list (`clips/campaigns.md`): Clix x JBL (needs a JBL logo overlay; files unlock after joining) and Bobby Van Riper. All campaigns below pay on Instagram and use Twitch streams, which our pipeline handles.
 
-| Join order | Campaign | Pay | Competition (Nov 30, 07:45 UTC) | Twitch | Rules that matter |
+| Join order | Campaign | Pay | Competition (Dec 1, 07:45 UTC) | Twitch | Rules that matter |
 |---|---|---|---|---|---|
-| 1 | [Nogla $5,000](https://contentrewards.com/c/campaigns/ae573d30-b451-4d3b-ac9b-2cd3f72edd11) (Reach) | **$2.00 per 1K views**, up to $500/clip | **0 clippers** | nogla (+ pastaroniravioli, emerome, moomooclover) | Only clips from Nogla + Pastaroniravioli's Nov 14 stream or Emerome + MoomooClover's Nov 18 stream (we read "11/14" and "11/18" as dates; confirm in the brief after joining). Now supported with `"clips_between"`. [Rules](https://reachclipping.com/Nogla). Reach rules. |
-| 2 | [SypherPK $7,500](https://contentrewards.com/c/campaigns/f2c529a0-6777-4e8a-b50b-4c8bd4e4d90f) (Reach) | **$2.00 per 1K views**, up to $500/clip, $5,569 left | 19 clippers | sypherpk (+ Replays, Maddynf) | Only clips from their Nov 15 streams. Uses `"clips_between"`. Reach rules. |
-| 3 | [YourRAGE $7,500 Pool](https://contentrewards.com/c/campaigns/2064cdb1-4357-4380-b99c-119c5b320d31) (Reach) | $7.5K pool, split by views | 324 clippers (~$23 per clipper): crowded | yourragegaming | Any of his content. Reach rules. |
+| 1 | [Nogla $5,000](https://contentrewards.com/c/campaigns/ae573d30-b451-4d3b-ac9b-2cd3f72edd11) (Reach) | **$2.00 per 1K views**, up to $500/clip | **0 clippers** (5 days; may not be shown in the campaign browser) | nogla (+ pastaroniravioli, emerome, moomooclover) | Only clips from Nogla + Pastaroniravioli's Nov 14 stream or Emerome + MoomooClover's Nov 18 stream (we read "11/14" and "11/18" as dates; confirm in the brief after joining). Now supported with `"clips_between"`. [Rules](https://reachclipping.com/Nogla). Reach rules. |
+| 2 | [SypherPK $7,500](https://contentrewards.com/c/campaigns/f2c529a0-6777-4e8a-b50b-4c8bd4e4d90f) (Reach) | **$2.00 per 1K views**, up to $500/clip, $5,004 left | 20 clippers | sypherpk (+ Replays, Maddynf) | Only clips from their Nov 15 streams. Uses `"clips_between"`. Reach rules. |
+| 3 | [YourRAGE $7,500 Pool](https://contentrewards.com/c/campaigns/2064cdb1-4357-4380-b99c-119c5b320d31) (Reach) | $7.5K pool, split by views | 370 clippers (~$20 per clipper): crowded | yourragegaming | Any of his content. Reach rules. |
 | 4 | [Arky $3,000 Pool](https://contentrewards.com/c/campaigns/772d9a4f-b60a-4bcb-b9b3-25d7b2edbf25) (Reach) | $3K pool, split by views; ends Dec 19 | 35 clippers (~$83 per clipper) | arky | Reach rules. |
-| 5 | [Lacy $25,000 30-Day Pool](https://contentrewards.com/c/campaigns/dc7183a8-7779-4b54-99a8-b7ac8c8452ec) (Reach) | $25K pool; ends Dec 21 | 1,212 clippers (~$21 per clipper) | lacy | #Lacy, his name in the caption, no logos, audience at least 50% US/CA/UK/AU/NZ. |
+| 5 | [Lacy $25,000 30-Day Pool](https://contentrewards.com/c/campaigns/dc7183a8-7779-4b54-99a8-b7ac8c8452ec) (Reach) | $25K pool; ends Dec 21 | 1,374 clippers (~$18 per clipper) | lacy | #Lacy, his name in the caption, no logos, audience at least 50% US/CA/UK/AU/NZ. |
 
 **Filled up since Nov 26:** Lacy 155 → 859 clippers, YourRAGE 0 → 86, Boeshi 18 → 51 ($956 left). **Crowded:** Silky (409), CORE, Clix, KreekCraft, Kai Cenat.
 
