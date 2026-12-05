@@ -2,11 +2,11 @@
 
 GTA 6 launched today, and streamer marathons are live right now. Pool campaigns split a fixed pot by each clipper's share of approved views **when the pool ends**, so posting early, while few clippers have joined, wins the biggest share. Also on the supervisor's per-view list (`clips/campaigns.md`): Clix x JBL (needs a JBL logo overlay; files unlock after joining) and Bobby Van Riper. All campaigns below pay on Instagram and use Twitch streams, which our pipeline handles.
 
-| Join order | Campaign | Pay | Competition (Dec 4, 07:45 UTC) | Twitch | Rules that matter |
+| Join order | Campaign | Pay | Competition (Dec 5, 07:45 UTC) | Twitch | Rules that matter |
 |---|---|---|---|---|---|
-| 1 | [Emiru $7,500](https://contentrewards.com/c/campaigns/71fd4b6c-f7d6-457f-a18d-843e3f8cc620) (Reach) | **$2.00 per 1K views** | **0 clippers** (new Dec 2) | emiru, extraemily (30 clips in 7 days) | Only clips from Emiru's or ExtraEmily's **Nov 29** streams (`"clips_between"`). [Rules](https://reachclipping.com/Emiru). Reach rules. |
-| 2 | [Jason $9,000 Pool](https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33) (Reach) | $9K pool, split by views | **2 clippers** (new Dec 2, a fresh cycle; the last Jason pool ended with ~3,000 clippers) | jasontheween (30 clips in 7 days) | Any of his content. Reach rules. Will fill fast. |
-| 3 | [Nogla $5,000](https://contentrewards.com/c/campaigns/ae573d30-b451-4d3b-ac9b-2cd3f72edd11) (Reach) | **$2.00 per 1K views**, up to $500/clip | 0 clippers (8 days; may not be shown in the campaign browser) | nogla (+ emerome) | Only clips from the Nov 14 / Nov 18 streams (`"clips_between"`). [Rules](https://reachclipping.com/Nogla). |
+| 1 | [Emiru $7,500](https://contentrewards.com/c/campaigns/71fd4b6c-f7d6-457f-a18d-843e3f8cc620) (Reach) | **$2.00 per 1K views** | **2 clippers**, $7,405 left (new Dec 2) | emiru, extraemily (30 clips in 7 days) | Only clips from Emiru's or ExtraEmily's **Nov 29** streams (`"clips_between"`). [Rules](https://reachclipping.com/Emiru). Reach rules. |
+| 2 | [Jason $9,000 Pool](https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33) (Reach) | $9K pool, split by views | **19 clippers** (new Dec 2, a fresh cycle; the last Jason pool ended with ~3,000 clippers) | jasontheween (30 clips in 7 days) | Any of his content. Reach rules. Will fill fast. |
+| 3 | [Nogla $5,000](https://contentrewards.com/c/campaigns/ae573d30-b451-4d3b-ac9b-2cd3f72edd11) (Reach) | **$2.00 per 1K views**, up to $500/clip | 0 clippers (9 days; may not be shown in the campaign browser) | nogla (+ emerome) | Only clips from the Nov 14 / Nov 18 streams (`"clips_between"`). [Rules](https://reachclipping.com/Nogla). |
 | 4 | [Arky $3,000 Pool](https://contentrewards.com/c/campaigns/772d9a4f-b60a-4bcb-b9b3-25d7b2edbf25) (Reach) | $3K pool; ends Dec 19 | 90 clippers (~$33 per clipper) | arky | Reach rules. |
 
 **Nearly spent:** SypherPK ($1,638 left of $7,500, 43 clippers). **Crowded:** YourRAGE pool (427), Lacy 30-day pool (1,477), Silky, CORE, Clix, KreekCraft, Kai Cenat. **Skipped:** TJR $100K (Kick/YouTube, finance, $0.65/1K).
