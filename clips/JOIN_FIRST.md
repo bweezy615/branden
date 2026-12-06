@@ -2,14 +2,15 @@
 
 GTA 6 launched today, and streamer marathons are live right now. Pool campaigns split a fixed pot by each clipper's share of approved views **when the pool ends**, so posting early, while few clippers have joined, wins the biggest share. Also on the supervisor's per-view list (`clips/campaigns.md`): Clix x JBL (needs a JBL logo overlay; files unlock after joining) and Bobby Van Riper. All campaigns below pay on Instagram and use Twitch streams, which our pipeline handles.
 
-| Join order | Campaign | Pay | Competition (Dec 5, 07:45 UTC) | Twitch | Rules that matter |
+| Join order | Campaign | Pay | Competition (Dec 6, 07:45 UTC) | Twitch | Rules that matter |
 |---|---|---|---|---|---|
-| 1 | [Emiru $7,500](https://contentrewards.com/c/campaigns/71fd4b6c-f7d6-457f-a18d-843e3f8cc620) (Reach) | **$2.00 per 1K views** | **2 clippers**, $7,405 left (new Dec 2) | emiru, extraemily (30 clips in 7 days) | Only clips from Emiru's or ExtraEmily's **Nov 29** streams (`"clips_between"`). [Rules](https://reachclipping.com/Emiru). Reach rules. |
-| 2 | [Jason $9,000 Pool](https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33) (Reach) | $9K pool, split by views | **19 clippers** (new Dec 2, a fresh cycle; the last Jason pool ended with ~3,000 clippers) | jasontheween (30 clips in 7 days) | Any of his content. Reach rules. Will fill fast. |
-| 3 | [Nogla $5,000](https://contentrewards.com/c/campaigns/ae573d30-b451-4d3b-ac9b-2cd3f72edd11) (Reach) | **$2.00 per 1K views**, up to $500/clip | 0 clippers (9 days; may not be shown in the campaign browser) | nogla (+ emerome) | Only clips from the Nov 14 / Nov 18 streams (`"clips_between"`). [Rules](https://reachclipping.com/Nogla). |
+| 1 | [Emiru $7,500](https://contentrewards.com/c/campaigns/71fd4b6c-f7d6-457f-a18d-843e3f8cc620) (Reach) | **$2.00 per 1K views** | **2 clippers**, $7,403 left (new Dec 2) | emiru, extraemily (30 clips in 7 days) | Only clips from Emiru's or ExtraEmily's **Nov 29** streams (`"clips_between"`). [Rules](https://reachclipping.com/Emiru). Reach rules. |
+| 2 | [Nogla $5,000](https://contentrewards.com/c/campaigns/ae573d30-b451-4d3b-ac9b-2cd3f72edd11) (Reach) | **$2.00 per 1K views**, up to $500/clip | **2 clippers**, $4,810 left | nogla (+ emerome) | Only clips from the Nov 14 / Nov 18 streams (`"clips_between"`). [Rules](https://reachclipping.com/Nogla). |
+| 3 | [Yugi $3,000 Pool](https://contentrewards.com/c/campaigns/ed654eb8-7204-4e57-9a9d-e3c9f1f8a67d) (Reach) | $3K pool; ends Jan 4 | **0 clippers, new Dec 6** | yugi2x (clips up to 1.4K views this week) | His livestreams or YouTube footage (we use Twitch). [Rules](https://reachclipping.com/Yugi). Reach rules. |
 | 4 | [Arky $3,000 Pool](https://contentrewards.com/c/campaigns/772d9a4f-b60a-4bcb-b9b3-25d7b2edbf25) (Reach) | $3K pool; ends Dec 19 | 90 clippers (~$33 per clipper) | arky | Reach rules. |
+| 5 | [Jason $9,000 Pool](https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33) (Reach) | $9K pool, split by views | 358 clippers (19 yesterday; filling fast) | jasontheween | Any of his content. Reach rules. |
 
-**Nearly spent:** SypherPK ($1,638 left of $7,500, 43 clippers). **Crowded:** YourRAGE pool (427), Lacy 30-day pool (1,477), Silky, CORE, Clix, KreekCraft, Kai Cenat. **Skipped:** TJR $100K (Kick/YouTube, finance, $0.65/1K).
+**Also open:** [Astrid Wett](https://contentrewards.com/c/campaigns/73ff24f8-853e-4cc3-bfda-c7ada822899b) ($1.25 per 1K, up to $150/clip, 0 clippers, new Dec 6; a clip only earns after 10K views; twitch.tv/astridwett, clips a few hundred views). **Nearly spent:** SypherPK ($1,487 left of $7,500, 42 clippers). **Crowded:** YourRAGE pool (536), Lacy 30-day pool (2,106), Silky, CORE, Clix, KreekCraft, Kai Cenat. **Skipped:** TJR $100K (Kick/YouTube, finance, $0.65/1K).
 
 Full scan with every pool and per-view campaign: `clips/campaigns.md`. Crowded pools we skip for now: Clix GTA VI marathon pool (149 clippers), CORE (739), Lacy 30-day (5,980).
 
@@ -19,7 +20,7 @@ Full scan with every pool and per-view campaign: `clips/campaigns.md`. Crowded p
 - "Tokyo Girl" GTA 6: a music-promotion campaign, not a streamer.
 - Gambling/crypto campaigns.
 
-## Reach's rules, which apply to Emiru, Jason, Nogla, SypherPK, YourRAGE, Arky, Lacy and Silky
+## Reach's rules, which apply to Emiru, Jason, Nogla, Yugi, SypherPK, YourRAGE, Arky, Lacy and Silky
 From [reachclipping.com/LACYGTA](https://reachclipping.com/LACYGTA):
 - **"Logos of any kind are not allowed."** Our on-screen @clipamole tag could count, so these entries use `"brand_tag": false`. The twitch.tv credit and #ad stay.
 - **"AI-generated content removes you from every Reach campaign permanently."** Our clips are the streamer's real footage, with captions transcribed from the real audio. That isn't AI-generated content, but **the hook text must be written by a human or the supervisor**, never invented quotes, and never fake or AI voice or video.
@@ -44,6 +45,8 @@ Add an entry **only after the owners confirm they joined** that campaign. Re-rea
 {"twitch": "yourragegaming", "name": "YourRAGE", "campaign": "https://contentrewards.com/c/campaigns/2064cdb1-4357-4380-b99c-119c5b320d31", "facecam": "auto", "tags": ["#yourrage"], "brand_tag": false},
 {"twitch": "lacy", "name": "Lacy", "campaign": "https://contentrewards.com/c/campaigns/dc7183a8-7779-4b54-99a8-b7ac8c8452ec", "facecam": "auto", "tags": ["#Lacy"], "caption_note": "Lacy", "brand_tag": false},
 {"twitch": "kreekcraft", "name": "KreekCraft", "campaign": "https://contentrewards.com/c/campaigns/2eaa14fb-6927-4136-897e-b096e0d907d6", "facecam": null, "game": "Grand Theft Auto VI", "tags": ["#kreekcraft", "#gta6"], "caption_note": "Watch live: twitch.tv/kreekcraft"},
+{"twitch": "yugi2x", "name": "Yugi", "campaign": "https://contentrewards.com/c/campaigns/ed654eb8-7204-4e57-9a9d-e3c9f1f8a67d", "facecam": "auto", "tags": ["#yugi"], "brand_tag": false},
+{"twitch": "astridwett", "name": "Astrid Wett", "campaign": "https://contentrewards.com/c/campaigns/73ff24f8-853e-4cc3-bfda-c7ada822899b", "facecam": "auto", "tags": ["#astridwett"]},
 {"twitch": "arky", "name": "Arky", "campaign": "https://contentrewards.com/c/campaigns/772d9a4f-b60a-4bcb-b9b3-25d7b2edbf25", "facecam": "auto", "tags": ["#arky"], "brand_tag": false},
 {"twitch": "kaicenat", "name": "Kai Cenat", "campaign": "https://contentrewards.com/c/campaigns/1d2bcb00-c904-415f-aa82-f95b96baad86", "facecam": "auto", "game": "Grand Theft Auto VI", "tags": ["#kaicenat", "#gta6"]}
 ```

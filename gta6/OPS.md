@@ -42,7 +42,7 @@ _Decided Nov 14, 2026 (first supervisor run). Revisit at the Dec 6 and Jan 3 che
 - **Hosts:** reachable: graph.facebook.com, rupload.facebook.com, api.whop.com, id/api/gql.twitch.tv, Twitch clip CDN, huggingface.co, Google APIs. Added Nov 17 (were refused): `cas-server.xethub.hf.co`, `us.aws.cdn.hf.co` (Whisper model files), `d1ndex63qxojbr.cloudfront.net` (Twitch clip video). If downloads start failing with a proxy 403, check the proxy status for a new CDN host.
 - **Environment setup script** now installs `clips/requirements.txt` (yt-dlp, faster-whisper, OpenCV pinned below 5, PyAV pinned below 18; reasons in the file). Not yet proven in a fresh container.
 - **Facecam auto-detect (`clips/facecam.py`)** works with OpenCV 4.14: finds a static face in the corner of a synthetic clip, returns `none` for a clip with no face, and the detected box renders correctly. OpenCV 5 removed the face detector from the main package, hence the pin.
-- **Campaign picks:** the current hand-picked list, with ready `clips/config.json` entries, is `clips/JOIN_FIRST.md` (refreshed each daily run; Dec 3 order: Emiru $2/1K, Jason $9K pool, Nogla $2/1K, Arky pool). The full scan is `clips/campaigns.md`. Add a config entry only after the owners confirm they joined that campaign.
+- **Campaign picks:** the current hand-picked list, with ready `clips/config.json` entries, is `clips/JOIN_FIRST.md` (refreshed each daily run; Dec 6 order: Emiru $2/1K, Nogla $2/1K, Yugi $3K pool, Arky pool, Jason pool). The full scan is `clips/campaigns.md`. Add a config entry only after the owners confirm they joined that campaign.
 - **Content Rewards rules that changed our flow (verified on its help center):** (1) a post can only be submitted while it's **under 30 minutes old**, once, ever; (2) every clip needs a **clear disclosure at the start**. So renders now show `#ad` from frame 1 and captions start with `#ad`, and we only post when an owner is free to submit within 30 minutes (PLAN.md). Content Rewards is now its own site (contentrewards.com); Whop only handles withdrawals.
 - **Render:** every clip now carries `twitch.tv/<streamer>` (several campaigns require it) and all labels sit inside the Instagram Reels safe zone (clear of the bottom ~400 px and the right-hand buttons).
 - **Keys:** no `TWITCH_*` or `META_*` env vars yet, so `twitch.py top` (Twitch API) and posting are untested. `clips/config.json` has no streamers yet (no campaigns joined).
@@ -55,10 +55,22 @@ _Decided Nov 14, 2026 (first supervisor run). Revisit at the Dec 6 and Jan 3 che
 - Credentials (`GOOGLE_*` env vars): **not added yet**.
 - Scripts ready: v001 settings, v002 beginner tips, v003 map drive (`gta6/creator/scripts/`). Queue: `gta6/creator/queue.md`.
 
+## Dec 6 checkpoint
+**Results since the Nov 17 pivot: 0 clips posted, 0 views, $0.** Nothing has gone out because the owner setup steps (SETUP Parts A–E) are still open; the last owner input was Nov 19 (Instagram @clipamole created).
+
+**Ready on our side:** the pipeline (download → transcribe → render, facecam check frames, #ad, twitch.tv credit, Reels safe zone, `clips_between` and `game` filters); 2 test renders approved Nov 17; a daily scan of every public Content Rewards campaign; ready config entries in `clips/JOIN_FIRST.md`.
+
+**What the wait has cost:** early joiners win on these campaigns, and every fresh campaign has filled within days. Lacy's pool went 0 → 2,106 clippers, Kai 92 → 588, Silky 0 → 260, Jason 0 → 358 in 4 days. Open right now with almost no competition: Emiru and Nogla ($2.00 per 1K, 2 clippers each) and Yugi's new $3K pool (0).
+
+**Decisions (the owners' call):**
+1. **Clips: continue, but set a deadline.** The minimum to post is Part B (Content Rewards signup and joins), Part C (Twitch keys) and Part D (Meta app and Page token), about an hour in one sitting. Recommendation: do it this week. If nothing is set up by the **Dec 13** run, the supervisor drops to a weekly scan instead of daily.
+2. **GTA VI guides: drop the "YouTube Partner Program before Feb 1" goal.** It needed 4,000 watch hours from launch-week videos that were never made; from zero that's no longer reachable by Feb 1. The guide plan stays paused.
+3. **Next checkpoint: Jan 3**, judged on clips posted, approved views and Content Rewards earnings.
+
 ## Owners' checklist (only humans can do these)
 Clipamole, see `clips/SETUP.md`:
 1. **Part A**: ~~Instagram @clipamole~~ created Nov 19; still: switch it to Professional → Creator, rename display to "Clipamole | Streamer Clips", create the Facebook Page and link them.
-2. **Part B**: sign up on contentrewards.com, connect @clipamole there, and **join the 4 campaigns picked under Status**.
+2. **Part B**: sign up on contentrewards.com, connect @clipamole there, and **join the top picks in `clips/JOIN_FIRST.md`** (Dec 6: Emiru, Nogla, Yugi).
 3. **Parts C–D**: Twitch app keys, Meta app + Page token.
 4. **Part E**: start a session on environment `branden-clipamole`, add the 5 keys, say "keys added".
 5. Daily, at a time you choose: say "post", then paste the links the agent sends into Content Rewards **within 30 minutes**.
@@ -79,7 +91,7 @@ Clipamole, see `clips/SETUP.md`:
 - [ ] Thumbnail maker; timer overlay for v003.
 - [x] First 3 scripts + queue written (Nov 14). Ongoing: keep at least 3 scripts ready in `gta6/creator/scripts/` and a topic queue in `gta6/creator/queue.md`.
 - [ ] Daily: Rockstar news check. Plan triggers: online mode, PC date, creator platform.
-- [ ] Dec 6 checkpoint report.
+- [x] Dec 6 checkpoint report (see **Dec 6 checkpoint** above).
 
 ## Scorecard
 | Date | Subs | Watch hours (12 mo) | Shorts views (90 d) | Videos posted | Revenue | Notes |
@@ -124,3 +136,4 @@ Clipamole, see `clips/SETUP.md`:
 - Dec 3 07:41 UTC (daily run): No owner input since Nov 19 (no keys, no joins, config empty). Scan: 23 of 762, nothing new. Boeshi GTA 6 campaign closed (entry removed from JOIN_FIRST). Emiru ($2/1K), Jason pool and Nogla ($2/1K) still 0 clippers; SypherPK $1,446 left; Arky 90; YourRAGE 427; Lacy 1,744. Dec 6 checkpoint in 3 days with no posts. Nothing rendered or posted.
 - Dec 4 07:41 UTC (daily run): No owner input since Nov 19 (no keys, no joins, config empty). Scan: 23 of 780, nothing new or closed. Emiru ($2/1K) and Nogla ($2/1K) still 0 clippers; Jason $9K pool 0 → 2; Arky 90; SypherPK $1,386 left; YourRAGE 427; Lacy 1,886. Dec 6 checkpoint in 2 days with no posts. Nothing rendered or posted.
 - Dec 5 07:41 UTC (daily run): No owner input since Nov 19 (no keys, no joins, config empty). Scan: 22 of 788. New: "Streamer Reactions to YoDogg's New Song" ($1.75, $1.5K): skipped, it promotes a song (music rule). TapCap and Austin Millz closed (both already skipped). Clippers are arriving: Emiru 0 → 2 ($7,405 left), Jason pool 2 → 19; Nogla still 0; Arky 90; YourRAGE 517; Lacy 1,969. Dec 6 checkpoint is tomorrow with no posts. Nothing rendered or posted.
+- Dec 6 07:41 UTC (daily run + checkpoint): No owner input since Nov 19 (no keys, no joins, config empty). Scan: 24 of 777. NEW: **Yugi $3K pool** (Reach, 0 clippers, ends Jan 4; yugi2x has fresh Twitch clips) and **Astrid Wett** ($1.25/1K, 0 clippers, earns only after 10K views). Both added to JOIN_FIRST with config entries. Emiru 2 clippers, Nogla 0 → 2, Jason 19 → 358 (moved to #5). Wrote the **Dec 6 checkpoint**: 0 posts so far, owner setup is the only blocker; proposed a Dec 13 deadline and dropping the Feb 1 YouTube Partner Program goal. Nothing rendered or posted.
