@@ -102,8 +102,10 @@ def plan(work: Path, cfg: dict) -> Path:
         game = tw.game_id(s["game"]) if s.get("game") else None  # campaigns that only pay for one game
         start, end = clip_window(s, cfg)
         for c in tw.top_clips(s["twitch"], start, end):
+            # done also holds clips an earlier entry picked: a streamer in two campaigns never gets a clip posted twice
             if c["id"] not in done and c["view_count"] >= cfg["min_clip_views"] and game in (None, c["game_id"]):
                 picks.append((s, c))
+                done.add(c["id"])
     picks.sort(key=lambda sc: sc[1]["view_count"], reverse=True)
 
     items = []
@@ -113,7 +115,7 @@ def plan(work: Path, cfg: dict) -> Path:
         cam = s.get("facecam", "auto")
         box = list(detect(src) or []) if cam == "auto" else cam
         items.append({
-            "clip_id": c["id"], "streamer": s["twitch"], "clip_url": c["url"], "clip_views": c["view_count"],
+            "clip_id": c["id"], "streamer": s["twitch"], "campaign": s["campaign"], "clip_url": c["url"], "clip_views": c["view_count"],
             "title": c["title"], "src": str(src), "words": words,
             "transcript": " ".join(w["word"].strip() for w in words),
             "facecam": box, "check_frame": str(review_frame(src, box, work / "src" / f"{c['id']}.check.jpg")),
@@ -146,12 +148,12 @@ def make(work: Path, cfg: dict, post: bool) -> None:
     from render_clip import render
     if post:
         from meta import post_facebook, post_instagram
-    streamers = {s["twitch"]: s for s in cfg["streamers"]}
+    streamers = {(s["twitch"], s["campaign"]): s for s in cfg["streamers"]}  # a streamer can be in two campaigns
     posted = []
     for it in json.loads((work / "plan.json").read_text()):
         if it["skip"]:
             continue
-        s = streamers[it["streamer"]]  # KeyError = not permitted: stop
+        s = streamers[(it["streamer"], it["campaign"])]  # KeyError = not permitted: stop
         out = render(Path(it["src"]), it["words"], it["hook"], work / "out" / f"{it['clip_id']}.mp4",
                      tuple(it["facecam"]) if it["facecam"] else None, s["twitch"], s.get("brand_tag", True))
         row = {"date": str(date.today()), "streamer": s["twitch"], "campaign": s["campaign"],

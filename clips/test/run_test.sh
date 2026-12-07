@@ -12,15 +12,16 @@ python3 - "$work" <<'PY'
 import json, sys
 work = sys.argv[1]
 words = [{"word": w, "start": i * 0.4, "end": i * 0.4 + 0.35} for i, w in enumerate("no way he did that chat".split())]
-base = {"streamer": "teststreamer", "clip_url": "https://clips.twitch.tv/x", "clip_views": 999, "title": "t",
+base = {"streamer": "teststreamer", "campaign": "test", "clip_url": "https://clips.twitch.tv/x", "clip_views": 999, "title": "t",
         "words": words, "transcript": "", "hook": "HE DID NOT EXPECT THAT", "caption_title": "t"}
 plan = [dict(base, clip_id="c1", src=f"{work}/src/c1.mp4", facecam=[0.0, 0.0, 0.3, 0.3], skip=False),
-        dict(base, clip_id="c2", src=f"{work}/src/c2.mp4", facecam=[], skip=False),
+        dict(base, clip_id="c2", campaign="other", src=f"{work}/src/c2.mp4", facecam=[], skip=False),  # same streamer, 2nd campaign
         dict(base, clip_id="c3", src=f"{work}/src/missing.mp4", facecam=[], skip=True)]
 json.dump(plan, open(f"{work}/plan.json", "w"))
 sys.path.insert(0, "clips")
 import run
-run.make(__import__("pathlib").Path(work), {"hashtags": [], "streamers": [{"twitch": "teststreamer", "name": "T", "campaign": "test"}]}, post=False)
+run.make(__import__("pathlib").Path(work), {"hashtags": [], "streamers": [{"twitch": "teststreamer", "name": "T", "campaign": "test"},
+    {"twitch": "teststreamer", "name": "T", "campaign": "other", "brand_tag": False}]}, post=False)
 PY
 for c in c1 c2; do
   read -r w h < <(ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=p=0:s=x "$work/out/$c.mp4" | tr x ' ')

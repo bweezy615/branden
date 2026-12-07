@@ -57,4 +57,4 @@ Add an entry **only after the owners confirm they joined** that campaign. Re-rea
 {"twitch": "kaicenat", "name": "Kai Cenat", "campaign": "https://contentrewards.com/c/campaigns/1d2bcb00-c904-415f-aa82-f95b96baad86", "facecam": "auto", "game": "Grand Theft Auto VI", "tags": ["#kaicenat", "#gta6"]}
 ```
 
-A streamer can be in two campaigns (Lacy, Jason): `run.py` picks clips per config entry, so the CORE entries' date window and Fortnite filter keep those clips apart from the open-ended entries. The `"game"` value must match Twitch's exact category name. The supervisor checks it with `Twitch.game_id` on the first run.
+A streamer can be in two campaigns (Lacy, Jason): each plan item carries its campaign, and a clip goes to the first config entry that picks it, never to two. List the narrower CORE entries above the open-ended ones. The `"game"` value must match Twitch's exact category name. The supervisor checks it with `Twitch.game_id` on the first run.
