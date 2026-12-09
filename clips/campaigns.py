@@ -3,7 +3,7 @@
 
 Usage: python3 clips/campaigns.py <out.md> [<out.json>]
 
-Reads the public sitemap, fetches each public campaign page (plain HTML; robots.txt only
+Reads the public campaign sitemap, fetches each public campaign page (plain HTML; robots.txt only
 disallows /api/), and reads the campaign record embedded in the page. Keeps campaigns that:
   - are active, public and pay per 1,000 views (CPM) or split a pool by views,
   - pay on Instagram (the one Content Rewards platform we post to),
@@ -32,9 +32,12 @@ BANNED_CATEGORIES = {"crypto", "gambling", "casino", "betting"}
 
 
 def campaign_urls() -> list[str]:
-    xml = requests.get(f"{SITE}/sitemap.xml", headers=UA, timeout=30)
+    xml = requests.get(f"{SITE}/sitemap-campaigns.xml", headers=UA, timeout=30)  # listed in /sitemap.xml (an index)
     xml.raise_for_status()
-    return sorted(set(re.findall(r"<loc>(https://contentrewards\.com/c/campaigns/[0-9a-f-]{36})</loc>", xml.text)))
+    urls = sorted(set(re.findall(r"<loc>(https://contentrewards\.com/c/campaigns/[0-9a-f-]{36})</loc>", xml.text)))
+    if not urls:  # the sitemap moved or changed shape: stop rather than overwrite the shortlist with nothing
+        raise RuntimeError(f"no campaign URLs in {SITE}/sitemap-campaigns.xml")
+    return urls
 
 
 def page_record(url: str) -> dict:
