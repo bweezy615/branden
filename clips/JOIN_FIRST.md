@@ -2,24 +2,24 @@
 
 GTA 6 launched today, and streamer marathons are live right now. Pool campaigns split a fixed pot by each clipper's share of approved views **when the pool ends**, so posting early, while few clippers have joined, wins the biggest share. Also on the supervisor's per-view list (`clips/campaigns.md`): Clix x JBL (needs a JBL logo overlay; files unlock after joining) and Bobby Van Riper. All campaigns below pay on Instagram and use Twitch streams, which our pipeline handles.
 
-| Join order | Campaign | Pay | Competition (Dec 13, 07:45 UTC) | Twitch | Rules that matter |
+| Join order | Campaign | Pay | Competition (Dec 14, 07:45 UTC) | Twitch | Rules that matter |
 |---|---|---|---|---|---|
-| 1 | [Nogla $5,000](https://contentrewards.com/c/campaigns/ae573d30-b451-4d3b-ac9b-2cd3f72edd11) (Reach) | **$2.00 per 1K views**, up to $500/clip | 10 clippers, **$2,404 left** (spending fast) | nogla (+ emerome) | Only clips from the Nov 14 / Nov 18 streams (`"clips_between"`). [Rules](https://reachclipping.com/Nogla). |
-| 2 | [Lanah Cherry $2,500](https://contentrewards.com/c/campaigns/d0441daa-c362-4da3-9fa1-81c9bf8873f6) (Reach) | $1.00 per 1K views, up to $150/clip | **0 clippers** | lanahcherry (clips up to 1.3K views this week) | Any of her stream content. Reach rules. |
-| 3 | [Jynxzi $15,000](https://contentrewards.com/c/campaigns/1a79f7f8-161e-4c65-8d14-c49183c81ef6) (Reach) | $1.00 per 1K views, up to $500/clip | **0 clippers** | jynxzi (clips 14K–24K views this week) | Only his **Dec 11 Fortnite Chapter 8** stream (`"clips_between"` + `"game": "Fortnite"`). [Rules](https://reachclipping.com/Jynxzi). Reach rules. |
-| 4 | [Emiru $7,500](https://contentrewards.com/c/campaigns/71fd4b6c-f7d6-457f-a18d-843e3f8cc620) (Reach) | **$2.00 per 1K views** | 52 clippers, **$2,720 left** | emiru, extraemily | Only clips from Emiru's or ExtraEmily's **Nov 29** streams (`"clips_between"`). [Rules](https://reachclipping.com/Emiru). Reach rules. |
+| 1 | [Nogla $5,000](https://contentrewards.com/c/campaigns/ae573d30-b451-4d3b-ac9b-2cd3f72edd11) (Reach) | **$2.00 per 1K views**, up to $500/clip | 11 clippers, **$2,438 left** | nogla (+ emerome) | Only clips from the Nov 14 / Nov 18 streams (`"clips_between"`). [Rules](https://reachclipping.com/Nogla). |
+| 2 | [Lanah Cherry $2,500](https://contentrewards.com/c/campaigns/d0441daa-c362-4da3-9fa1-81c9bf8873f6) (Reach) | $1.00 per 1K views, up to $150/clip | 2 clippers | lanahcherry (clips up to 1.3K views this week) | Any of her stream content. Reach rules. |
+| 3 | [Jynxzi $15,000](https://contentrewards.com/c/campaigns/1a79f7f8-161e-4c65-8d14-c49183c81ef6) (Reach) | $1.00 per 1K views, up to $500/clip | **55 clippers**, $11.2K left | jynxzi (clips 14K–24K views this week) | Only his **Dec 11 Fortnite Chapter 8** stream (`"clips_between"` + `"game": "Fortnite"`). [Rules](https://reachclipping.com/Jynxzi). Reach rules. |
+| 4 | [Emiru $7,500](https://contentrewards.com/c/campaigns/71fd4b6c-f7d6-457f-a18d-843e3f8cc620) (Reach) | **$2.00 per 1K views** | 59 clippers, **$2,031 left** | emiru, extraemily | Only clips from Emiru's or ExtraEmily's **Nov 29** streams (`"clips_between"`). [Rules](https://reachclipping.com/Emiru). Reach rules. |
 | 5 | [CORE Gaming: Adapt + Silky + Jason](https://contentrewards.com/c/campaigns/b0614c84-a926-4237-bf28-6ba7f768d436) (Reach) | $1.00 per 1K views, up to $500/clip | 109 clippers, $15.1K left | adapt, silky, jasontheween | Only their **Dec 6 Fortnite Chapter 8** streams (`"clips_between"` + `"game": "Fortnite"`). [Rules](https://reachclipping.com/COREGAMING). Reach rules. |
 | 6 | [Yugi $3,000 Pool](https://contentrewards.com/c/campaigns/ed654eb8-7204-4e57-9a9d-e3c9f1f8a67d) (Reach) | $3K pool; ends Jan 4 | 144 clippers | yugi2x | His livestreams or YouTube footage (we use Twitch). [Rules](https://reachclipping.com/Yugi). Reach rules. |
 | 7 | [Arky $3,000 Pool](https://contentrewards.com/c/campaigns/772d9a4f-b60a-4bcb-b9b3-25d7b2edbf25) (Reach) | $3K pool; ends Dec 19 | 127 clippers (~$23 per clipper) | arky | Reach rules. |
-| 8 | [Jason $9,000 Pool](https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33) (Reach) | $9K pool, split by views | 707 clippers | jasontheween | Any of his content. Reach rules. |
+| 8 | [Jason $9,000 Pool](https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33) (Reach) | $9K pool, split by views | 755 clippers | jasontheween | Any of his content. Reach rules. |
 
-**Also open:** [Astrid Wett](https://contentrewards.com/c/campaigns/73ff24f8-853e-4cc3-bfda-c7ada822899b) ($1.25 per 1K, up to $150/clip, 3 clippers; a clip only earns after 10K views; twitch.tv/astridwett, clips a few hundred views). **Nearly spent:** SypherPK ($730 left of $7,500, 47 clippers). **Crowded:** YourRAGE pool (695), Lacy 30-day pool (3,146), Silky pool (618), Silky, CORE, Clix, KreekCraft, Kai Cenat. **Skipped:** TJR $100K (Kick/YouTube, finance, $0.65/1K).
+**Also open:** [Astrid Wett](https://contentrewards.com/c/campaigns/73ff24f8-853e-4cc3-bfda-c7ada822899b) ($1.25 per 1K, up to $150/clip, 3 clippers; a clip only earns after 10K views; twitch.tv/astridwett, clips a few hundred views). **Nearly spent:** SypherPK ($872 left of $7,500, 42 clippers). **Crowded:** YourRAGE pool (704), Lacy 30-day pool (3,209), Silky pool (617), Silky, CORE, Clix, KreekCraft, Kai Cenat. **Skipped:** TJR $100K (Kick/YouTube, finance, $0.65/1K).
 
 Full scan with every pool and per-view campaign: `clips/campaigns.md`. Crowded pools we skip for now: Clix GTA VI marathon pool (149 clippers), CORE (739), Lacy 30-day (5,980).
 
 **Skipped:**
 - Absorber Fortnite $8.5K (new Dec 13): YouTube livestreams only.
-- CORE $30K pool (150 clippers by Dec 13): its sources are CORE's YouTube, TikTok, Instagram and X posts, not Twitch, and we can't download from those.
+- CORE $30K pool (265 clippers by Dec 14): its sources are CORE's YouTube, TikTok, Instagram and X posts, not Twitch, and we can't download from those.
 - Clixmas x Buffalo Wild Wings ($1/1K, Dec 9 restaurant stream): needs the BWW logo on screen for the whole video and a 10K-view minimum; our renderer has no logo overlay yet.
 - OhnePixel x Caedrel: budget spent ($10K), paused Dec 10.
 - Lauren Hamden GTA 6: wants an account dedicated to her.
