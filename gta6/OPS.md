@@ -1,3 +1,5 @@
+> **PAUSED Dec 19, 2026 (owners' request, to save usage).** Daily scheduled run disabled; supervisor session archived. All code, research and setup docs stay in `clips/` and `gta6/`. To resume: re-enable the "Clipamole supervisor daily run" scheduled task (or start a new session on environment `branden-clipamole`) and finish `clips/SETUP.md`.
+
 # GTA VI content business: operating file
 
 Single source of truth. The supervisor agent reads this first every run, works its queue, then updates **Status**, **Scorecard** and **Log** and pushes to `claude/clever-tesla-lza1gp`. Playbook: `.claude/skills/gta6-business/SKILL.md`.
